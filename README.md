@@ -1,3 +1,3 @@
 # My Project
 Hello from my computer!
-My names is Ivan Kiamro
+My names is Ivan Kimaro
